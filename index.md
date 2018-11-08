@@ -6,4 +6,4 @@ Welcome to the infracamp wiki!
 
 ## Learning programming
 
-- [HTML getting started guide](learn/html)
+- [HTML getting started guide](learn-html)
